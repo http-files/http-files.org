@@ -176,6 +176,21 @@ clients:
     description: >
       Rust CLI with companion vim plugin.
 
+  httpc:
+    name: http-client (httpc)
+    shortName: httpc
+    author: dan323
+    type: cli
+    platform: CLI (Java 21+), desktop, IntelliJ, MCP server
+    language: Kotlin
+    repo: https://github.com/dan323/http-client
+    docs: https://dan323.github.io/http-client/
+    description: >
+      Runs .http files with assertions written as `# @assert` comments, request
+      chaining and http-client.env.json environments. Implements a subset of the
+      JetBrains format; response handler scripts, GraphQL, WebSocket and gRPC
+      are not supported.
+
   http-request-in-editor:
     name: http-request-in-editor
     shortName: http-request-in-editor
